@@ -1,0 +1,6 @@
+model,f1,recall
+logistic,0.4371584699453552,0.7843137254901961
+knn,0.0,0.0
+vote,0.0,0.0
+tree,0,0
+boosting,0,0
